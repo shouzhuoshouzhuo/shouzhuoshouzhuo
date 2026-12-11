@@ -1,12 +1,17 @@
-## 实习经历
+<div align="center">
 
-- **满帮集团** · Agent 平台研发实习生
+### 💼 实习经历
+
+**满帮集团**  
+Agent 平台研发实习生
+
+</div>
+
+---
 
 <div align="center">
 
 ### ✍️ 守拙手记
-
-<br>
 
 <a href="https://shouzhuoshouzhuo.github.io/blog/">
   <img
