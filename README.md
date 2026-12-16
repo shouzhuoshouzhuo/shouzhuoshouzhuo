@@ -1,6 +1,9 @@
 <div align="center">
 
-### 💼 实习经历
+### 💼 工作与实习经历
+
+**Stellar Nexus AI**  
+大模型算法工程师
 
 **满帮集团**  
 Agent 平台研发实习生
